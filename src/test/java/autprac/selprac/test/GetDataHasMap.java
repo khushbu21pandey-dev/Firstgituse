@@ -29,6 +29,7 @@ public class GetDataHasMap extends BaseTest{
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 		String prodname= "ZARA COAT 3";
 		driver.get("https://rahulshettyacademy.com/client");
+		System.out.println("we have landed to the url");
 		LandingPage landingpage=new LandingPage(driver);
 		driver.manage().timeouts().pageLoadTimeout(Duration.ofSeconds(30));
 		landingpage.login(input.get("email"),input.get("password"));
